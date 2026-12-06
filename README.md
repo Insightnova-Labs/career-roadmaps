@@ -11,8 +11,18 @@ Data Analytics, Artificial Intelligence and Machine Learning.
 Explore eight specialised career pathways, supported by
 shared foundational knowledge and progressive skill development.
 
-The master visual roadmap is currently being prepared
-for publication.
+
+![InsightNova Labs Master Career Roadmap](master-career-roadmap.png)
+
+Explore the eight career pathways available within the
+InsightNova Labs learning framework.
+
+[View full-size career roadmap](master-career-roadmap.png)
+
+**Roadmap version:** 1.0
+
+**Published:** December 2026
+
 
 ## Career Pathways
 
